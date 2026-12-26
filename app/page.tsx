@@ -4,7 +4,7 @@ import { tripData } from "@/lib/trip-data"
 
 export default function Home() {
   return (
-    <main className="min-h-screen bg-background">
+    <main className="grid h-dvh grid-rows-[auto_1fr] overflow-hidden bg-background">
       <HeroSection />
       <DailyItinerary itinerary={tripData.itinerary} />
     </main>
