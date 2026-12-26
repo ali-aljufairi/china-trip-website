@@ -123,3 +123,25 @@
     @apply bg-background text-foreground;
   }
 }
+
+:root {
+  color-scheme: light;
+  --scrollbar-thumb: color-mix(in srgb, var(--foreground) 38%, transparent);
+  --scrollbar-hover: color-mix(in srgb, var(--foreground) 60%, transparent);
+}
+
+.dark {
+  color-scheme: dark;
+  --scrollbar-thumb: color-mix(in srgb, var(--foreground) 45%, transparent);
+  --scrollbar-hover: color-mix(in srgb, var(--foreground) 70%, transparent);
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--scrollbar-thumb) transparent;
+}
+
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--scrollbar-thumb); }
+::-webkit-scrollbar-thumb:hover { background: var(--scrollbar-hover); }
